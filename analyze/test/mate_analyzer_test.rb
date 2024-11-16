@@ -400,6 +400,13 @@ class MateAnalyzerTest < Minitest::Test
     assert_equal [[4, 7]], analyzer.find_removable_neighbors([5, 7])
   end
 
+  def test_king_position
+    fen = PGN::FEN.new("r3rkR1/1p1b3Q/8/pP1nq1p1/P1p5/4P3/3PN1PP/R5K1 b - - 7 31")
+    position = fen.to_position
+    analyzer = MateAnalyzer.new(position)
+    assert_equal [5, 7], analyzer.find_king_position
+  end
+
   def test_build_analysis
     fen = PGN::FEN.new("r3rkR1/1p1b3Q/8/pP1nq1p1/P1p5/4P3/3PN1PP/R5K1 b - - 7 31")
     position = fen.to_position
@@ -412,6 +419,7 @@ class MateAnalyzerTest < Minitest::Test
     assert_equal "r", position.board.at(4, 7)
     assert_equal "r", position.board.at("e8")
     assert_equal [], analysis[:analysis][:blocking_squares]
+    assert_equal [5, 7], analysis[:analysis][:mated_king_pos]
     assert_equal [[4, 7]], analysis[:analysis][:removable_neighbors]
     assert_equal [[6, 7]], analysis[:analysis][:capturable_checkers]
   end

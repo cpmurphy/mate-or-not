@@ -1,6 +1,7 @@
 #!/usr/bin/env ruby
 require 'json'
 require 'pgn'
+require_relative 'lib/pgn_summary'
 require_relative 'lib/mate_analyzer'
 
 def mate_position(game)
@@ -19,15 +20,25 @@ end
 mate_positions = []
 
 ARGV.each do |filename|
-  pgn_content = File.read(filename)
-  games = PGN.parse(pgn_content)
-
-  games.each do |game|
-    if position = mate_position(game)
-      analyzer = MateAnalyzer.new(position)
-      mate_positions << analyzer.build_analysis
+  summary = PgnSummary.new(File.open(filename, encoding: Encoding::ISO_8859_1))
+  game_count = summary.load.size
+  (0...game_count).each do |game_number|
+    pgn = summary.game_at(game_number)
+    if pgn.include?('#')
+      game = PGN.parse(pgn)[0]
+      if position = mate_position(game)
+        analyzer = MateAnalyzer.new(position)
+        analysis = analyzer.build_analysis
+        analysis[:from] = "#{game.tags['White']} vs #{game.tags['Black']} #{game.tags['Date'][0...4]}"
+        mate_positions << analysis
+      end
     end
   end
 end
 
-puts JSON.pretty_generate(mate_positions)
+opts = {
+  object_nl: "\n",
+  space: ' '
+}
+puts JSON.generate(mate_positions, opts)
+

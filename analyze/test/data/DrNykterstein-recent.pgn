@@ -1,0 +1,149 @@
+[Event "Blitz Titled Arena July '23"]
+[Site "https://lichess.org/mnzRRVVN"]
+[Date "2023.07.01"]
+[Round ""]
+[White "DrNykterstein"]
+[Black "hitter1999"]
+[Result "1-0"]
+[WhiteElo "3112"]
+[BlackElo "2810"]
+[ECO "A01"]
+[UTCDate "2023.07.01"]
+[UTCTime "21:31:18"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-1"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Nimzo-Larsen Attack: Indian Variation"]
+[Termination "Normal"]
+
+1.b3 Nf6 2.Bb2 g6 3.Nf3 Bg7 4.g3 O-O 5.Bg2 d6 6.d4 c5 7.dxc5 Qa5+ 8.Nfd2
+Qxc5 9.c4 Ng4 10.Ne4 Qa5+ 11.Bc3 Bxc3+ 12.Nexc3 Nc6 13.h3 Nf6 14.O-O Qh5
+15.e3 Qe5 16.Re1 h5 17.f4 Qa5 18.Kh2 Rd8 19.Qd2 e6 20.Ne4 Qf5 21.Nxf6+
+Qxf6 22.Nc3 Qe7 23.Rad1 a6 24.Qb2 Qf6 25.Qc1 Qe7 26.Rd2 Bd7 27.Red1 Be8
+28.Ne4 d5 29.cxd5 exd5 30.Nc3 Qxe3 31.Nxd5 Rxd5 32.Rxd5 Qe7 33.Re1 Qf6 34.
+Qd2 h4 35.g4 a5 36.Rd6 Qg7 37.Qf2 Qf8 38.Red1 Qe7 39.g5 Nb4 40.Qxh4 Bc6
+41.f5 Bxg2 42.fxg6 fxg6 43.Rxg6+ Kf7 44.Qh7+ Ke8 45.Rg8+ Qf8 46.Qd7# 1-0
+
+[Event "Blitz Titled Arena July '23"]
+[Site "https://lichess.org/Zjo5ckAr"]
+[Date "2023.07.01"]
+[Round ""]
+[White "DrNykterstein"]
+[Black "RebeccaHarris"]
+[Result "1-0"]
+[WhiteElo "3125"]
+[BlackElo "2959"]
+[ECO "A01"]
+[UTCDate "2023.07.01"]
+[UTCTime "21:51:31"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-3"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Termination "Normal"]
+
+1.b3 Nf6 2.Bb2 d5 3.Nf3 Bf5 4.e3 e6 5.Be2 Be7 6.Nh4 Bg6 7.Nxg6 hxg6 8.d3
+c5 9.Nd2 Nc6 10.Nf3 Qc7 11.c4 O-O-O 12.cxd5 Nxd5 13.a3 Bf6 14.Qc2 Qa5+ 15.
+Kf1 Bxb2 16.Qxb2 f6 17.Rc1 Kb8 18.g3 g5 19.Kg2 g4 20.Nd2 f5 21.h3 gxh3+
+22.Rxh3 Rxh3 23.Kxh3 g5 24.Kg2 f4 25.e4 Nde7 26.Nc4 Qc7 27.Qf6 fxg3 28.
+fxg3 Nd4 29.Bg4 Nxb3 30.Rh1 Nc6 31.Bxe6 Nbd4 32.Bd5 Ne7 33.Rh7 Nxd5 34.
+exd5 Qc8 35.Nd6 Rf8 36.Rxb7+ Ka8 37.Rxa7+ Kxa7 38.Nxc8+ Rxc8 39.d6 1-0
+
+[Event "Blitz Titled Arena July '23"]
+[Site "https://lichess.org/p1qjdF9i"]
+[Date "2023.07.01"]
+[Round ""]
+[White "ChessWeeb"]
+[Black "DrNykterstein"]
+[Result "0-1"]
+[WhiteElo "2715"]
+[BlackElo "3116"]
+[ECO "B01"]
+[UTCDate "2023.07.01"]
+[UTCTime "21:36:20"]
+[WhiteRatingDiff "-1"]
+[BlackRatingDiff "+2"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Termination "Normal"]
+
+1.e4 d5 2.e5 c5 3.f4 Nc6 4.Nf3 Bf5 5.d4 e6 6.Bd3 Bxd3 7.Qxd3 cxd4 8.f5 Qd7
+9.fxe6 fxe6 10.O-O Nge7 11.Ng5 Nxe5 12.Qg3 N7c6 13.Bf4 Bd6 14.Qh3 O-O-O
+15.Qxe6 h6 16.Qxd7+ Kxd7 17.Nh3 d3 18.Na3 Bc5+ 19.Kh1 Bxa3 20.bxa3 dxc2
+21.Rfc1 Nc4 22.Rxc2 Rhe8 23.Nf2 g5 24.Bg3 Nd4 25.Rc3 Ne2 26.Rb3 Kc6 27.Nd3
+a5 28.a4 Nd4 29.Rc3 Ne2 30.Rb3 Nxg3+ 31.hxg3 Re3 32.Rab1 b6 33.Rc1 Rde8
+34.Kh2 R8e6 35.Rbc3 Kd6 36.Rb3 Re2 37.Rcb1 Rxa2 38.Rxb6+ Nxb6 39.Rxb6+ Ke7
+40.Rb5 Rxa4 41.Nc5 Ra1 42.Rb7+ Kd6 43.Nxe6 Kxe6 44.Rb6+ Ke5 45.Rxh6 d4 46.
+g4 d3 47.Rh8 0-1
+
+[Event "Blitz Titled Arena July '23"]
+[Site "https://lichess.org/qRWrCATW"]
+[Date "2023.07.01"]
+[Round ""]
+[White "dr_xStranger"]
+[Black "DrNykterstein"]
+[Result "0-1"]
+[WhiteElo "2735"]
+[BlackElo "3082"]
+[ECO "B01"]
+[UTCDate "2023.07.01"]
+[UTCTime "20:06:20"]
+[WhiteRatingDiff "-2"]
+[BlackRatingDiff "+6"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Scandinavian Defense: Bronstein Variation"]
+[Termination "Normal"]
+
+1.e4 d5 2.exd5 Qxd5 3.Nc3 Qd6 4.Nf3 Nf6 5.d4 a6 6.Ne5 Nc6 7.Nc4 Qxd4 8.
+Qxd4 Nxd4 9.Bd3 Bf5 10.Bxf5 Nxf5 11.O-O O-O-O 12.Bf4 e6 13.Ne5 Bd6 14.Rfe1
+Nd5 15.Nxd5 exd5 16.g3 Bxe5 17.Bxe5 f6 18.Bc3 h5 19.Rad1 c6 20.Kg2 Rde8
+21.b3 Kd7 22.Kf3 Rxe1 23.Rxe1 Re8 24.Rd1 Nd6 25.Bd4 Ke6 26.Be3 Nf7 27.Kg2
+Ne5 28.h3 Kf5 29.Bd4 Rd8 30.f4 Nf7 31.Re1 Nd6 32.Kf3 Re8 33.g4+ hxg4+ 34.
+hxg4+ Kg6 35.Rh1 Re4 36.c3 f5 37.Rg1 Kf7 38.Be5 fxg4+ 39.Rxg4 Nf5 40.Rg1
+Re3+ 41.Kf2 Rh3 42.a4 g6 43.Re1 c5 44.Rd1 Ne3 45.Rg1 b5 46.axb5 axb5 47.
+Ra1 Ng4+ 48.Kg2 Rd3 49.Bh8 Ke6 50.Ra7 b4 51.cxb4 cxb4 52.Rb7 Rxb3 53.Rb5
+Ne3+ 54.Kf2 Nc4 55.Ke2 Re3+ 56.Kf2 b3 57.Rb8 Rh3 58.Kg2 Rd3 59.Kf2 Kf5 60.
+Ke2 Re3+ 61.Kf2 Kxf4 62.Rf8+ Ke4 63.Re8+ Kd3 64.Rd8 Re2+ 65.Kf3 Nd2+ 66.
+Kf4 Re4+ 67.Kg5 d4 68.Rb8 Re2 69.Kxg6 Rg2+ 70.Kf5 Rf2+ 71.Ke6 Rh2 72.Be5
+Re2 73.Kf6 Rxe5 74.Kxe5 Kc3 75.Rc8+ Kd3 76.Rb8 b2 77.Kd5 b1=Q 78.Rc8 Qb7+
+79.Kd6 Qxc8 80.Ke5 Nc4+ 81.Kf6 Kc3 82.Kg6 d3 83.Kg7 d2 84.Kh6 d1=Q 85.Kg6
+Qd6+ 86.Kh7 Qcc7+ 87.Kg8 Qdd8# 0-1
+
+[Event "Blitz Titled Arena July '23"]
+[Site "https://lichess.org/mnzRRVVN"]
+[Date "2023.07.01"]
+[Round ""]
+[White "DrNykterstein"]
+[Black "hitter1999"]
+[Result "1-0"]
+[WhiteElo "3112"]
+[BlackElo "2810"]
+[ECO "A01"]
+[UTCDate "2023.07.01"]
+[UTCTime "21:31:18"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-1"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Termination "Normal"]
+
+1.b3 Nf6 2.Bb2 g6 3.Nf3 Bg7 4.g3 O-O 5.Bg2 d6 6.d4 c5 7.dxc5 Qa5+ 8.Nfd2
+Qxc5 9.c4 Ng4 10.Ne4 Qa5+ 11.Bc3 Bxc3+ 12.Nexc3 Nc6 13.h3 Nf6 14.O-O Qh5
+15.e3 Qe5 16.Re1 h5 17.f4 Qa5 18.Kh2 Rd8 19.Qd2 e6 20.Ne4 Qf5 21.Nxf6+
+Qxf6 22.Nc3 Qe7 23.Rad1 a6 24.Qb2 Qf6 25.Qc1 Qe7 26.Rd2 Bd7 27.Red1 Be8
+28.Ne4 d5 29.cxd5 exd5 30.Nc3 Qxe3 31.Nxd5 Rxd5 32.Rxd5 Qe7 33.Re1 Qf6 34.
+Qd2 h4 35.g4 a5 36.Rd6 Qg7 37.Qf2 Qf8 38.Red1 Qe7 39.g5 Nb4 40.Qxh4 Bc6
+41.f5 Bxg2 42.fxg6 fxg6 43.Rxg6+ Kf7 44.Qh7+ Ke8 45.Rg8+ Qf8 46.Qd7# 1-0
+

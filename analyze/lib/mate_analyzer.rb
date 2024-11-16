@@ -214,6 +214,7 @@ class MateAnalyzer
     checking_pieces = find_checking_pieces(king_pos)
 
     {
+      mated_king_pos: king_pos,
       blocking_squares: find_blocking_squares(checking_pieces, king_pos),
       capturable_checkers: find_capturable_checkers(checking_pieces, king_pos),
       removable_neighbors: find_removable_neighbors(king_pos)
