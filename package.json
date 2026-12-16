@@ -9,8 +9,8 @@
   },
   "main": "src/mate-or-not.js",
   "scripts": {
-    "copy-assets": "copyfiles -u 3 \"node_modules/cm-chessboard/assets/**/*.{css,css.map,svg}\" src/cm-chessboard-assets",
-    "copy-js": "copyfiles -u 2 \"node_modules/cm-chessboard/src/Chessboard.js\" src/js/cm-chessboard",
+    "copy-assets": "node scripts/copy-assets.mjs assets",
+    "copy-js": "node scripts/copy-assets.mjs js",
     "copy-all": "npm run copy-assets && npm run copy-js",
     "prebuild": "npm run copy-all",
     "prestart": "npm run copy-all",
@@ -23,9 +23,6 @@
   "homepage": "https://github.com/cpmurphy/mate-or-not#readme",
   "directories": {
     "doc": "doc"
-  },
-  "devDependencies": {
-    "copyfiles": "^2.4.1"
   },
   "dependencies": {
     "cm-chessboard": "^8.7.4"
