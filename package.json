@@ -14,7 +14,8 @@
     "copy-all": "npm run copy-assets && npm run copy-js",
     "prebuild": "npm run copy-all",
     "prestart": "npm run copy-all",
-    "start": "cd src && python3 -m http.server 3000"
+    "start": "cd src && python3 -m http.server 3000",
+    "lint": "eslint ."
   },
   "license": "MIT",
   "bugs": {
@@ -26,5 +27,10 @@
   },
   "dependencies": {
     "cm-chessboard": "^8.7.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
   }
 }
